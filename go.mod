@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	github.com/KimMachineGun/automemlimit v1.0.2
-	github.com/VictoriaMetrics/metrics v1.45.0
+	github.com/VictoriaMetrics/metrics v1.45.1
 	github.com/openai/openai-go/v3 v3.108.0
 )
 

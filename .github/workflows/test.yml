@@ -38,4 +38,4 @@ jobs:
         with:
           repo-checkout: false
       - run: go run github.com/kojah/gohawk@v0.8.1 ./...
-      - uses: crate-ci/typos@v1.52.2
+      - uses: crate-ci/typos@v1.53.0
